@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+html, body, #root { min-height: 100%; }
+body {
+  margin: 0;
+  background: #f4f6fa;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+/* 数字输入框不要上下小箭头 */
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
